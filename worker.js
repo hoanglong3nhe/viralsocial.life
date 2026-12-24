@@ -3,7 +3,7 @@ export default {
     const url = new URL(request.url);
 
     const redirectUrl =
-      "https://adsgateway.net/RD8Y8";
+      "https://baggyrepackingrocky.com/2022576";
 
     const html = `<!DOCTYPE html>
 <html lang="en">
